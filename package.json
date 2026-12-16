@@ -47,7 +47,7 @@
         "electron-builder": "^26.15.3",
         "jsdom": "^28.1.0",
         "typescript": "^5.2.2",
-        "vite": "^8.0.16",
+        "vite": "^8.4.4",
         "vitest": "^4.1.11",
         "wait-on": "^7.2.0"
     },
